@@ -14,6 +14,8 @@
   <img src="https://www.gitskins.com/api/section/projects?username=searching4me&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F360135074%3Fu%3Dfbdd836b72d5d4fcc7890fda739456b8f175c74b%26v%3D4" alt="searching4me projects visual" />
 </p>
 
+- [searching4me](https://github.com/searching4me/searching4me) · ★ 0 — My GitHub profile
+- [Smashpunkt](https://github.com/searching4me/Smashpunkt) · ★ 0
 - [probable-couscous](https://github.com/searching4me/probable-couscous) · ★ 0
 - [PixelForge-Studio-Assignment](https://github.com/searching4me/PixelForge-Studio-Assignment) · ★ 0
 - [literate-octo-waddle](https://github.com/searching4me/literate-octo-waddle) · ★ 0
@@ -34,7 +36,7 @@
 <summary><b>📊 By the numbers</b></summary>
 <br/>
 
-<b>3</b> public repositories, <b>0</b> stars, <b>19</b> contributions in the last year, a longest streak of <b>2</b> days and <b>0</b> followers.
+<b>5</b> public repositories, <b>0</b> stars, <b>24</b> contributions in the last year, a longest streak of <b>2</b> days and <b>0</b> followers.
 
 <p align="center">
   <img src="https://www.gitskins.com/api/section/stats?username=searching4me&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F360135074%3Fu%3Dfbdd836b72d5d4fcc7890fda739456b8f175c74b%26v%3D4" alt="searching4me stats visual" />
